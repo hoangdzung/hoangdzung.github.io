@@ -4,7 +4,7 @@
 
 title: Trung-Dung Hoang # the website title (if blank, full name will be used instead)
 first_name: Trung-Dung
-middle_name: 
+middle_name:
 last_name: Hoang
 # contact_note: >
 #   Please reach me via email at <a href="mailto:trung.hoang@unibe.ch>" target="_blank">trung.hoang@unibe.ch</a>
@@ -14,7 +14,7 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
 #   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
 #   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 #   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords:  # add your own keywords or leave empty
+keywords: # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🇻🇳 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
